@@ -1,0 +1,224 @@
+doggo@zeus ~/casino> py main.py 8052 &
+[1] 59548
+doggo@zeus ~/casino>
+doggo@zeus ~/casino> Sep 18 01:44:10 :: INFO: OurouborosMUD 1.0 alpha
+Sep 18 01:44:10 :: INFO: Verifying table integrity.
+Sep 18 01:44:10 :: INFO: Verification successful -- loading world.
+Sep 18 01:44:10 :: INFO: Running game on port 8052.
+Sep 18 01:44:10 :: INFO: Opening mother connection.
+Sep 18 01:44:10 :: INFO: Binding to all IP interfaces on this host.
+Sep 18 01:44:23 :: INFO: New connection from S0106f8345a8e7453.ok.shawcable.net.
+Sep 18 01:44:24 :: INFO: Kyle is logging in.
+Sep 18 01:44:24 :: INFO: Kyle has entered the game.
+Sep 18 03:35:59 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 18 03:36:02 :: INFO: Kyle is logging in.
+Sep 18 03:36:04 :: INFO: Kyle usurping existing connection.
+Sep 18 03:36:04 :: INFO: Closing link to S0106f8345a8e7453.ok.shawcable.net.
+Sep 18 03:36:13 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 18 03:36:15 :: INFO: Kyle is logging in.
+Sep 18 03:36:21 :: INFO: Kyle usurping existing connection.
+Sep 18 03:36:21 :: INFO: Closing link to d-66-183-115-62.bc.hsia.telus.net.
+Sep 18 05:53:12 :: INFO: New connection from 204.76.203.222.ptr.pfcloud.network.
+Sep 18 05:53:12 :: INFO: New connection from 204.76.203.221.ptr.pfcloud.network.
+Sep 18 05:53:12 :: ERROR: [Errno 104] Connection reset by peer
+Traceback (most recent call last):
+  File "/home/doggo/casino/main.py", line 63, in <module>
+    network.loop(mud, db, command_interpreter)
+  File "/home/doggo/casino/server.py", line 278, in loop
+    self.poll_for_input()
+  File "/home/doggo/casino/server.py", line 229, in poll_for_input
+    self._descriptors[id].poll_for_input()
+  File "/home/doggo/casino/descriptor_data.py", line 120, in poll_for_input
+    read = self.recv(config.PACKET_SIZE)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/doggo/casino/descriptor_data.py", line 115, in recv
+    return ret_val
+           ^^^^^^^
+UnboundLocalError: cannot access local variable 'ret_val' where it is not associated with a value
+^C
+[1]+  Exit 1                  python3.12 main.py 8052
+doggo@zeus ~/casino> py main.py 8052 &
+[1] 939972
+doggo@zeus ~/casino> Sep 20 14:40:48 :: INFO: OurouborosMUD 1.0 alpha
+Sep 20 14:40:48 :: INFO: Verifying table integrity.
+Sep 20 14:40:48 :: INFO: Verification successful -- loading world.
+Sep 20 14:40:48 :: INFO: Running game on port 8052.
+Sep 20 14:40:48 :: INFO: Opening mother connection.
+Sep 20 14:40:48 :: INFO: Binding to all IP interfaces on this host.
+Sep 20 14:40:58 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 20 14:40:59 :: INFO: Closing link to d-66-183-115-62.bc.hsia.telus.net.
+Sep 20 14:41:57 :: INFO: New connection from localhost.localdomain.
+Sep 20 14:41:58 :: INFO: Kyle is logging in.
+Sep 20 14:41:59 :: INFO: Kyle has entered the game.
+Sep 20 14:42:22 :: INFO: OurouborosMUD 1.0 alpha
+Sep 20 14:42:22 :: INFO: Verifying table integrity.
+Sep 20 14:42:22 :: INFO: Verification successful -- loading world.
+Sep 20 14:42:22 :: INFO: Running game on port 8052.
+Sep 20 14:42:22 :: INFO: Opening mother connection.
+Sep 20 14:42:22 :: INFO: Binding to all IP interfaces on this host.
+Sep 20 14:42:22 :: INFO: Recovering from Copyover.
+Sep 20 14:42:22 :: INFO: Removing old Copyover File.
+Sep 20 14:43:29 :: INFO: OurouborosMUD 1.0 alpha
+Sep 20 14:43:29 :: INFO: Verifying table integrity.
+Sep 20 14:43:29 :: INFO: Verification successful -- loading world.
+Sep 20 14:43:29 :: INFO: Running game on port 8052.
+Sep 20 14:43:29 :: INFO: Opening mother connection.
+Sep 20 14:43:29 :: INFO: Binding to all IP interfaces on this host.
+Sep 20 14:43:29 :: INFO: Recovering from Copyover.
+Sep 20 14:43:29 :: INFO: Removing old Copyover File.
+Sep 20 14:43:36 :: INFO: Kyle has left the game.
+doggo@zeus ~/casino> Sep 20 14:44:57 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 20 14:44:59 :: INFO: Kyle is logging in.
+Sep 20 14:45:00 :: INFO: Kyle has entered the game.
+Sep 20 23:06:22 :: INFO: Kyle has left the game.
+Sep 21 02:11:05 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:11:06 :: INFO: Kyle is logging in.
+Sep 21 02:11:06 :: INFO: Kyle has entered the game.
+draconian_city
+Sep 21 02:11:24 :: INFO: Closing link to d-66-183-115-62.bc.hsia.telus.net.
+Traceback (most recent call last):
+  File "/home/doggo/casino/main.py", line 63, in <module>
+    network.loop(mud, db, command_interpreter)
+  File "/home/doggo/casino/server.py", line 288, in loop
+    self.handle_disconnects(mud)
+  File "/home/doggo/casino/server.py", line 212, in handle_disconnects
+    self.remove_descriptor_by_id(id)
+  File "/home/doggo/casino/server.py", line 122, in remove_descriptor_by_id
+    d.shutdown(socket.SHUT_WR)
+  File "/home/doggo/casino/descriptor_data.py", line 98, in shutdown
+    self._socket.shutdown(how)
+OSError: [Errno 107] Transport endpoint is not connected
+doggo@zeus ~/casino> py main.py 8052 &
+[2] 1136826
+[1]   Done                    python3.12 main.py 8052
+doggo@zeus ~/casino> Sep 21 02:12:26 :: INFO: OurouborosMUD 1.0 alpha
+Sep 21 02:12:26 :: INFO: Verifying table integrity.
+Sep 21 02:12:26 :: INFO: Verification successful -- loading world.
+Sep 21 02:12:26 :: INFO: Running game on port 8052.
+Sep 21 02:12:26 :: INFO: Opening mother connection.
+Sep 21 02:12:26 :: INFO: Binding to all IP interfaces on this host.
+Sep 21 02:12:31 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:12:32 :: INFO: Kyle is logging in.
+Sep 21 02:12:32 :: INFO: Kyle has entered the game.
+Sep 21 02:12:36 :: INFO: Closing link to d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:12:43 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:12:44 :: INFO: Kyle is logging in.
+Sep 21 02:12:45 :: INFO: Kyle recovering lost connection.
+Sep 21 02:12:49 :: INFO: Closing link to d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:12:52 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:12:53 :: INFO: Kyle is logging in.
+Sep 21 02:12:54 :: INFO: Kyle recovering lost connection.
+stockville
+
+doggo@zeus ~/casino>
+doggo@zeus ~/casino> Traceback (most recent call last):
+  File "/home/doggo/casino/descriptor_data.py", line 105, in send
+    self._socket.send(bytes)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/doggo/casino/main.py", line 63, in <module>
+    network.loop(mud, db, command_interpreter)
+  File "/home/doggo/casino/server.py", line 284, in loop
+    self.flush_output()
+  File "/home/doggo/casino/server.py", line 245, in flush_output
+    d.flush_output()
+  File "/home/doggo/casino/descriptor_data.py", line 130, in flush_output
+    self.send(bytes(self.out_buf, "utf-8"))
+  File "/home/doggo/casino/descriptor_data.py", line 107, in send
+    mudlog.warning("Trying to write to disconnected socket: {}.".format(self.addr))
+                                                                        ^^^^^^^^^
+AttributeError: 'descriptor_data' object has no attribute 'addr'
+
+[2]+  Exit 1                  python3.12 main.py 8052
+doggo@zeus ~/casino>
+doggo@zeus ~/casino> git pull
+remote: Enumerating objects: 9, done.
+remote: Counting objects: 100% (9/9), done.
+remote: Compressing objects: 100% (1/1), done.
+remote: Total 5 (delta 4), reused 5 (delta 4), pack-reused 0 (from 0)
+Unpacking objects: 100% (5/5), 671 bytes | 2.00 KiB/s, done.
+From https://github.com/doggo4orce/casino
+   e78ada6..e3f8ba2  main       -> origin/main
+Updating e78ada6..e3f8ba2
+Fast-forward
+ descriptor_data.py |  2 +-
+ medit.py           | 28 +++++++++++++++++++++-------
+ redit.py           |  2 +-
+ 3 files changed, 23 insertions(+), 9 deletions(-)
+doggo@zeus ~/casino> py main.py 8052
+Sep 21 02:19:03 :: INFO: OurouborosMUD 1.0 alpha
+Sep 21 02:19:03 :: INFO: Verifying table integrity.
+Sep 21 02:19:03 :: INFO: Verification successful -- loading world.
+Sep 21 02:19:03 :: INFO: Running game on port 8052.
+Sep 21 02:19:03 :: INFO: Opening mother connection.
+Sep 21 02:19:03 :: INFO: Binding to all IP interfaces on this host.
+Sep 21 02:19:13 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:19:15 :: INFO: Kyle is logging in.
+Sep 21 02:19:15 :: INFO: Kyle has entered the game.
+Sep 21 02:19:18 :: INFO: Closing link to d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:39:38 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:39:39 :: INFO: Kyle is logging in.
+Sep 21 02:39:39 :: INFO: Kyle recovering lost connection.
+Sep 21 02:41:44 :: INFO: Closing link to d-66-183-115-62.bc.hsia.telus.net.
+
+
+Sep 21 02:43:03 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 02:43:04 :: INFO: Kyle is logging in.
+Sep 21 02:43:05 :: INFO: Kyle recovering lost connection.
+^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A
+^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[B^[[B
+
+
+
+Sep 21 03:36:39 :: WARNING: Trying to write to disconnected socket: d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 03:36:39 :: INFO: Closing link to d-66-183-115-62.bc.hsia.telus.net.
+Traceback (most recent call last):
+  File "/home/doggo/casino/main.py", line 63, in <module>
+    network.loop(mud, db, command_interpreter)
+  File "/home/doggo/casino/server.py", line 288, in loop
+    self.handle_disconnects(mud)
+  File "/home/doggo/casino/server.py", line 212, in handle_disconnects
+    self.remove_descriptor_by_id(id)
+  File "/home/doggo/casino/server.py", line 122, in remove_descriptor_by_id
+    d.shutdown(socket.SHUT_WR)
+  File "/home/doggo/casino/descriptor_data.py", line 98, in shutdown
+    self._socket.shutdown(how)
+OSError: [Errno 107] Transport endpoint is not connected
+doggo@zeus ~/casino>
+doggo@zeus ~/casino>
+doggo@zeus ~/casino> git pull
+Already up to date.
+doggo@zeus ~/casino>
+doggo@zeus ~/casino>
+doggo@zeus ~/casino>
+doggo@zeus ~/casino> git pull
+Already up to date.
+doggo@zeus ~/casino> py main.py 8052
+Sep 21 03:38:32 :: INFO: OurouborosMUD 1.0 alpha
+Sep 21 03:38:32 :: INFO: Verifying table integrity.
+Sep 21 03:38:32 :: INFO: Verification successful -- loading world.
+Sep 21 03:38:32 :: INFO: Running game on port 8052.
+Sep 21 03:38:32 :: INFO: Opening mother connection.
+Sep 21 03:38:32 :: INFO: Binding to all IP interfaces on this host.
+Sep 21 03:38:38 :: INFO: New connection from d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 03:38:40 :: INFO: Kyle is logging in.
+Sep 21 03:38:40 :: INFO: Kyle has entered the game.
+Sep 21 03:41:43 :: WARNING: Trying to write to disconnected socket: d-66-183-115-62.bc.hsia.telus.net.
+Sep 21 03:41:43 :: INFO: Closing link to d-66-183-115-62.bc.hsia.telus.net.
+Traceback (most recent call last):
+  File "/home/doggo/casino/main.py", line 63, in <module>
+    network.loop(mud, db, command_interpreter)
+  File "/home/doggo/casino/server.py", line 288, in loop
+    self.handle_disconnects(mud)
+  File "/home/doggo/casino/server.py", line 212, in handle_disconnects
+    self.remove_descriptor_by_id(id)
+  File "/home/doggo/casino/server.py", line 122, in remove_descriptor_by_id
+    d.shutdown(socket.SHUT_WR)
+  File "/home/doggo/casino/descriptor_data.py", line 98, in shutdown
+    self._socket.shutdown(how)
+OSError: [Errno 107] Transport endpoint is not connected
+doggo@zeus ~/casino> tmux capture-pane -pS - > mud_output.txt
+
